@@ -8,3 +8,5 @@ The root endpoint returns a JSON health response.
 
 This repository is used to verify CloudRevol's staging deployment pipeline.
 A documentation-only commit can be used to exercise the push webhook.
+
+The deployed health endpoint can be checked with `GET /`.
